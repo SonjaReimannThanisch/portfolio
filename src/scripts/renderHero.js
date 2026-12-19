@@ -178,6 +178,8 @@ function switchLanguage(language) {
     renderMyWork();
     alignSkillsContent();
     renderReferences();
+    initReferenceCarousel();
+    updateReferenceToggleButtons();
     renderContact();
     initContactForm();
     switchLanguageLegals();
