@@ -253,4 +253,14 @@ function alignSkillsContent() {
     content.style.transform = `translateY(${titleTop - contentTop}px)`;
 }
 
+// Temporary global access during migration
+Object.assign(window, {
+    toggleProject,
+    toggleReference,
+    initReferenceCarousel,
+    updateReferenceToggleButtons,
+    alignSkillsContent,
+});
+
 alignSkillsContent();
+
