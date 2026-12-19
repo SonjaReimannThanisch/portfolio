@@ -1,0 +1,27 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "Personal frontend developer portfolio showcasing my projects, skills and experience.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SonjaReimannThanisch/portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/SonjaReimannThanisch/portfolio/issues"
+  },
+  "homepage": "https://github.com/SonjaReimannThanisch/portfolio#readme",
+  "devDependencies": {
+    "sass": "^1.109.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  }
+}
