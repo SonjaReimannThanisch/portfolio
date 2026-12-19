@@ -1,6 +1,7 @@
 /**
  * Contains all localized portfolio content for German and English.
  */
+// export const translations = {
 const translations = {
     de: {
 
@@ -512,3 +513,5 @@ const translations = {
     }
 
 };
+
+// export type Language = keyof typeof translations;
