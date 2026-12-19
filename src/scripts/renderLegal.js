@@ -19,7 +19,7 @@ function showLegalView(startPage) {
                 
         <div id="impressum-layout" class="impressum-layout">
             <a class="portfolio-back-link" href="index.html#hero">
-                <img src="./assets/icons/arrow_back.png" alt="Zurück zum Portfolio">
+                <img src="/icons/arrow_back.png" alt="Zurück zum Portfolio">
             </a>
             <h2 class="legal-title">${legal.title}</h2>
             <div class="legal-content">
@@ -47,7 +47,7 @@ function showLegalView(startPage) {
                 </div>
                 <div class="legal-mobile-actions">
                     <a class="legal-prev-link" href="#impressum">
-                        <img src="./assets/icons/Property 1=Default.png" alt="Back">
+                        <img src="/icons/Property 1=Default.png" alt="Back">
                     </a>
                         ${getSocialLinks()}
                     </div>

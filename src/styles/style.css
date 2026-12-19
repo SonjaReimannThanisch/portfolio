@@ -1,6 +1,6 @@
 @font-face {
     font-family: "Quantico";
-    src: url("./assets/fonts/Quantico,Roboto_Mono/Quantico/Quantico-Regular.ttf")
+    src: url("/fonts/Quantico,Roboto_Mono/Quantico/Quantico-Regular.ttf")
         format("truetype");
     font-weight: 400;
     font-style: normal;
@@ -8,7 +8,7 @@
 
 @font-face {
     font-family: "Quantico";
-    src: url("assets/fonts/Quantico,Roboto_Mono/Quantico/Quantico-Bold.ttf")
+    src: url("/fonts/Quantico,Roboto_Mono/Quantico/Quantico-Bold.ttf")
         format("truetype");
     font-weight: 700;
     font-style: normal;

@@ -15,7 +15,7 @@ function renderHero() {
 
             <img
                 class="hero-image"
-                src="./assets/img/Q46-Z25-SAM-1_1721735680737-removebg-preview.png"
+                src="/img/Q46-Z25-SAM-1_1721735680737-removebg-preview.png"
                 alt="Portrait of Sonja Reimann-Thanisch"
             >
 
@@ -33,7 +33,7 @@ function renderHero() {
 
             <a class="next-section-link" href="#about">
                 <img
-                    src="./assets/icons/Property 1=Default.png"
+                    src="/icons/Property 1=Default.png"
                     alt="Next Page"
                 >
             </a>
@@ -102,17 +102,17 @@ function getSocialLinks() {
                 <ul>
                     <li>
                         <a href="mailto:sonja.reimann.thanisch@gmail.com">
-                                <img src="./assets/icons/Vector (1).png" alt="Email">
+                                <img src="/icons/Vector (1).png" alt="Email">
                             </a>
                         </li>
                         <li>
                             <a href="https://www.linkedin.com/in/sonja-reimann-thanisch-1574881b3/" target="_blank" rel="noopener noreferrer">
-                                <img src="./assets/icons/Vector.png" alt="LinkedIn">
+                                <img src="/icons/Vector.png" alt="LinkedIn">
                             </a>
                         </li>
                         <li>
                             <a href="https://github.com/SonjaReimannThanisch" target="_blank" rel="noopener noreferrer">
-                                <img src="./assets/icons/Vector (2).png" alt="GitHub">
+                                <img src="/icons/Vector (2).png" alt="GitHub">
                             </a>
                         </li>
                     <li class="language-link">
