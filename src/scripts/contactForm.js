@@ -90,6 +90,18 @@ function updateFieldValidationState(field) {
 
     updateFieldValidationClasses(field, isValid);
     updateFieldPlaceholder(field, isValid);
+    if (field.name === "email") {
+        updateEmailError(field, isValid);
+    }
+}
+
+function updateEmailError(field, isValid) {
+    const error = document.getElementById("email-error");
+    const text = translations[currentLanguage].validation;
+    field.setAttribute("aria-invalid", String(!isValid));
+    error.textContent = isValid || !field.value
+        ? ""
+        : text.emailInvalid;
 }
 
 /**

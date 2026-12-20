@@ -253,6 +253,7 @@ const translations = {
         validation: {
             nameRequired: "Dein Name ist erforderlich",
             emailRequired: "Deine E-Mail ist erforderlich",
+            emailInvalid: "Bitte gib eine gültige E-Mail-Adresse ein.",
             messageRequired: "Deine Nachricht ist erforderlich",
             privacyRequired: "Bitte akzeptiere die Datenschutzerklärung."
         }
@@ -507,6 +508,7 @@ const translations = {
         validation: {
             nameRequired: "Your name is required",
             emailRequired: "Your email is required",
+            emailInvalid: "Please enter a valid email address.",
             messageRequired: "Your message is required",
             privacyRequired: "Please accept the privacy policy."
         }

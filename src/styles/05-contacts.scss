@@ -267,3 +267,13 @@
 .contact-form input[type="checkbox"].error {
     border-color: #fd2e12;
 }
+
+.field-error {
+    color: #ff7461;
+    font-size: 15px;
+    margin: -12px 0 0 28px;
+
+    &:empty {
+        display: none;
+    }
+}
