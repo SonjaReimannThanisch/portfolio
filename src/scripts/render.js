@@ -299,7 +299,7 @@ function renderContact() {
         <div id="contact" class="contact-content">
             <form id="contact-form" class="contact-form" action="https://formspree.io/f/xwvgagbw" method="POST" novalidate>
                 <input type="text" name="name" placeholder="${text.form.name}" data-default-placeholder="${text.form.name}" data-error-message="${translations[currentLanguage].validation.nameRequired}" data-fs-field required>
-                <input type="email" name="email" placeholder="${text.form.email}" data-default-placeholder="${text.form.email}" data-error-message="${translations[currentLanguage].validation.emailRequired}" data-fs-field required>
+                <input type="email" pattern=".+@.+[.][A-Za-z]{2,}" name="email" placeholder="${text.form.email}" data-default-placeholder="${text.form.email}" data-error-message="${translations[currentLanguage].validation.emailRequired}" data-fs-field required>
                 <textarea name="message" placeholder="${text.form.message}" data-default-placeholder="${text.form.message}" data-error-message="${translations[currentLanguage].validation.messageRequired}" data-fs-field required></textarea>                
                 <label>
                     <input type="checkbox" name="privacy" required>
