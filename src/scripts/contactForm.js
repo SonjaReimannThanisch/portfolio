@@ -83,29 +83,29 @@ function getContactFields(form) {
 
 /**
  * Updates the validation state of a contact form field.
- * @param {HTMLElement} field - The form field to validate.
+ * @param {HTMLInputElement|HTMLTextAreaElement} field - The field to validate.
  */
 function updateFieldValidationState(field) {
-    let isValid = field.checkValidity();
-
+    const isValid = field.checkValidity();
     updateFieldValidationClasses(field, isValid);
-    updateFieldPlaceholder(field, isValid);
-    updateEmailError(field, isValid);
+    updateFieldError(field, isValid);
 }
 
 /**
- * Updates the error message for invalid email addresses.
+ * Displays the appropriate validation message for a form field.
  * @param {HTMLInputElement|HTMLTextAreaElement} field - The field to validate.
  * @param {boolean} isValid - Whether the field is valid.
  */
-function updateEmailError(field, isValid) {
-    if (field.name !== "email") return;
-
-    const error = document.getElementById("email-error");
+function updateFieldError(field, isValid) {
+    const error = document.getElementById(`${field.name}-error`);
     const text = translations[currentLanguage].validation;
     field.setAttribute("aria-invalid", String(!isValid));
-    error.textContent = isValid || !field.value
-        ? ""
+    if (isValid) {
+        error.textContent = "";
+        return;
+    }
+    error.textContent = field.validity.valueMissing
+        ? field.dataset.errorMessage
         : text.emailInvalid;
 }
 
