@@ -90,12 +90,17 @@ function updateFieldValidationState(field) {
 
     updateFieldValidationClasses(field, isValid);
     updateFieldPlaceholder(field, isValid);
-    if (field.name === "email") {
-        updateEmailError(field, isValid);
-    }
+    updateEmailError(field, isValid);
 }
 
+/**
+ * Updates the error message for invalid email addresses.
+ * @param {HTMLInputElement|HTMLTextAreaElement} field - The field to validate.
+ * @param {boolean} isValid - Whether the field is valid.
+ */
 function updateEmailError(field, isValid) {
+    if (field.name !== "email") return;
+
     const error = document.getElementById("email-error");
     const text = translations[currentLanguage].validation;
     field.setAttribute("aria-invalid", String(!isValid));
